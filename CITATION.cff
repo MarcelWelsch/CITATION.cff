@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+title: "Decision Operator D"
+abstract: "Deterministic decision schema with fixed stability rules."
+authors:
+  - family-names: Welsch
+    given-names: Marcel
+repository-code: https://github.com/MarcelWelsch/decision-operator
+keywords:
+  - decision-operator
+  - deterministic
+  - gate
+  - validator
+license: NONE
+hash-sha256: 87fc7bfa810d3dded1004cd31c1a61481d64ddc8b185673b1ab55a47f13348e7
